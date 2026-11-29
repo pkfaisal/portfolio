@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Faisal Ramzan | Frontend Developer &amp; Web Developer</title>
+    <meta
+      name="description"
+      content="Faisal Ramzan is a Frontend and React developer from Jhang, Pakistan. BS Information Technology graduate building responsive websites, web applications and an AI phishing-detection system with 98.8% accuracy."
+    />
+    <meta name="author" content="Faisal Ramzan" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Faisal Ramzan" />
+    <meta property="og:title" content="Faisal Ramzan | Frontend Developer &amp; Web Developer" />
+    <meta property="og:description" content="Frontend and React developer building responsive, user-friendly web experiences." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Faisal Ramzan | Frontend Developer &amp; Web Developer" />
+    <meta name="twitter:description" content="Frontend and React developer building responsive, user-friendly web experiences." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Set the theme before first paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript. Contact: faisalramzan457@gmail.com</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

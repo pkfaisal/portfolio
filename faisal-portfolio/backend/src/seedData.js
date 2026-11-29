@@ -1,0 +1,156 @@
+/**
+ * Initial content, taken ONLY from the CV / brief. Nothing here is invented:
+ *  - no GitHub / LinkedIn URLs (they are not in the CV; add them in Admin -> Social Links / GitHub)
+ *  - no technologies, years, challenges or results for the web projects (CV lists names only)
+ *  - skill "level" labels follow the CV profile text: "skilled in HTML, CSS, JavaScript, React.js"
+ *    (Primary) and "basic knowledge of Node.js, MongoDB, Python" (Basic). The remaining skills are
+ *    listed in the CV without a level and are labelled "Working Knowledge" - editable in Admin.
+ */
+const web = (title, summary) => ({
+  title,
+  summary,
+  category: 'Web Development',
+  source: 'manual',
+  visibility: 'public',
+  importState: 'manual',
+});
+
+export const seed = {
+  profile: {
+    name: 'Faisal Ramzan',
+    title: 'Frontend Developer',
+    roles: ['Frontend Developer', 'React Developer', 'Web Developer'],
+    secondaryTitle: 'Full-Stack Web Developer',
+    tagline: 'Building responsive, user-friendly web experiences with modern frontend technologies.',
+    shortBio:
+      'Motivated Frontend Developer skilled in HTML, CSS, JavaScript, and React.js, with basic knowledge of Node.js, MongoDB, and Python. Experienced in developing responsive websites and practical web applications, including e-commerce and management systems. Strong problem-solving skills, a quick learner, and passionate about building user-friendly applications while continuously improving technical abilities.',
+    aboutHeading: 'Turning ideas into useful digital experiences.',
+    aboutBio:
+      'I am a Frontend Developer from Jhang, Punjab, Pakistan, with a BS in Information Technology from the University of Jhang. I build responsive websites and practical web applications, from e-commerce and management systems to an AI-based phishing detection project, and I am always working to improve my technical abilities.',
+    interests: ['Frontend development', 'React.js', 'Web applications', 'AI & cybersecurity'],
+    developmentFocus:
+      'Responsive, user-friendly interfaces built with HTML, CSS, JavaScript and React.js, backed by Node.js and MongoDB where an application needs it.',
+    location: 'Jhang, Punjab, Pakistan',
+    email: 'faisalramzan457@gmail.com',
+    phone: '+92 317-6343553',
+    showPhone: true,
+    profileImage: '',
+    degree: 'BS Information Technology',
+    institution: 'University of Jhang',
+    languages: ['English', 'Urdu'],
+  },
+  settings: {
+    title: 'Faisal Ramzan | Frontend Developer & Web Developer',
+    metaDescription:
+      'Faisal Ramzan is a Frontend and React developer from Jhang, Pakistan. BS Information Technology graduate building responsive websites, web applications and an AI phishing-detection system with 98.8% accuracy.',
+    accent: '#4338ca',
+    defaultTheme: 'system',
+    heroEyebrow: 'From code to experience',
+    ctaPrimary: 'View My Projects',
+    ctaSecondary: 'Download CV',
+    ctaContact: 'Contact Me',
+    contactHeading: "Let's Build Something Useful.",
+    footerText: 'Built with passion for the web.',
+    seo: { keywords: ['Faisal Ramzan', 'Frontend Developer', 'React Developer', 'Web Developer', 'Jhang', 'Pakistan'], ogImage: '', canonicalUrl: '' },
+    gaId: '',
+    favicon: '',
+    logo: '',
+  },
+  socials: [{ platform: 'email', label: 'Email', url: 'mailto:faisalramzan457@gmail.com', enabled: true, order: 0 }],
+  education: [
+    {
+      degree: 'BS Information Technology',
+      institution: 'University of Jhang',
+      startDate: 'Oct 2021',
+      endDate: 'Sep 2025',
+      cgpa: '3.13 / 4.00',
+      marks: '',
+      percentage: '',
+      coursework: ['OOPs', 'C++', 'Web Development', 'Operating Systems', 'Networks', 'Data Security'],
+      description: '',
+      order: 0,
+    },
+    {
+      degree: 'Pre-Engineering',
+      institution: 'Faran Model College Jhang',
+      startDate: 'Aug 2018',
+      endDate: 'May 2020',
+      cgpa: '',
+      marks: '923 / 1100',
+      percentage: '83%',
+      coursework: [],
+      description: '',
+      order: 1,
+    },
+  ],
+  skills: [
+    ...['HTML', 'CSS', 'JavaScript', 'React.js'].map((name) => ({ name, category: 'Frontend', level: 'Primary' })),
+    ...['Bootstrap', 'jQuery', 'C++'].map((name) => ({ name, category: 'Frontend', level: 'Working Knowledge' })),
+    { name: 'Python', category: 'Backend', level: 'Basic Knowledge' },
+    { name: 'Node.js', category: 'Backend', level: 'Basic Knowledge' },
+    { name: 'PHP', category: 'Backend', level: 'Working Knowledge' },
+    { name: 'Express.js', category: 'Backend', level: 'Working Knowledge' },
+    { name: 'MySQL', category: 'Database', level: 'Working Knowledge' },
+    { name: 'MongoDB', category: 'Database', level: 'Basic Knowledge' },
+  ].map((s, i) => ({ icon: s.name.toLowerCase().replace(/[^a-z0-9]/g, ''), description: '', ...s, order: i })),
+  certifications: [
+    {
+      kind: 'certificate',
+      title: 'Certificate of Participation: IT Ticketing System',
+      organization: '3rd Global Science Technology and Management Conference (GSTMC-25), University of Jhang, Pakistan',
+      description: '',
+      date: 'Jan 2025',
+      file: '',
+      verificationUrl: '',
+      order: 0,
+    },
+    {
+      kind: 'internship',
+      title: 'Police Internship Program 2024 (Batch 8)',
+      organization: 'Jhang Police, Pakistan',
+      description: 'Completed two-week program under District Police Officer Muhammad Rashid Hadayat (PSP).',
+      date: '2024',
+      file: '',
+      verificationUrl: '',
+      order: 1,
+    },
+  ],
+  projects: [
+    {
+      title: 'URL Phishing Detection with Modern AI',
+      summary:
+        'Designed and implemented an AI-based system for real-time URL phishing detection, significantly improving security against social engineering attacks. Achieved a high classification accuracy of 98.8% to enhance real-time cybersecurity defense.',
+      category: 'AI / Cybersecurity',
+      year: '2025',
+      featured: true,
+      metric: { value: '98.8%', label: 'Classification accuracy' },
+      source: 'manual',
+      visibility: 'public',
+      importState: 'manual',
+    },
+    web('E-Commerce Website', 'An e-commerce web application.'),
+    web('Food Delivery System', 'A food delivery web application.'),
+    web('Live Weather Application', 'A web application showing live weather information.'),
+    web('Learning Management System', 'A learning management web application.'),
+    web('Medical Appointment Booking System', 'A web application for booking medical appointments.'),
+    web('Personal Portfolio Website', 'A personal portfolio website.'),
+    web('School Exam Paper Generator', 'A web application for generating school exam papers.'),
+    web('School Portfolio Website', 'A portfolio website for a school.'),
+  ].map((p, i) => ({
+    technologies: [],
+    features: [],
+    githubUrl: '',
+    liveUrl: '',
+    mainImage: '',
+    relatedImages: [],
+    screenshots: [],
+    video: '',
+    videoPoster: '',
+    caseStudy: { overview: '', challenges: '', solutions: '', results: '' },
+    featured: false,
+    year: '',
+    ...p,
+    order: i,
+  })),
+  github: { username: '', profileUrl: '', publicRepoCount: 0 },
+};
